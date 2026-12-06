@@ -1,0 +1,54 @@
+{
+  "name": "Hermey",
+  "identifier": "dev.hermey.app.source",
+  "subtitle": "Your Hermes bots, on your phone",
+  "description": "Native client for a self-hosted Hermes Agent. Every bot (Hermes profile) is reachable through one gateway; approvals, streaming replies and tool output appear in the conversation. Builds are unsigned and must be re-signed by your sideloading app.",
+  "iconURL": "https://raw.githubusercontent.com/macblizzard/hermey/main/icon-512.png",
+  "headerURL": "https://raw.githubusercontent.com/macblizzard/hermey/main/icon-512.png",
+  "tintColor": "#9A9AA0",
+  "featuredApps": [
+    "dev.hermey.app.mobile"
+  ],
+  "apps": [
+    {
+      "name": "Hermey",
+      "bundleIdentifier": "dev.hermey.app.mobile",
+      "developerName": "Hermey",
+      "subtitle": "Your Hermes bots, on your phone",
+      "localizedDescription": "Chats with every Hermes bot, streaming replies, tool cards, inline approvals and per-device pairing.",
+      "iconURL": "https://raw.githubusercontent.com/macblizzard/hermey/main/icon-512.png",
+      "tintColor": "#9A9AA0",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.712",
+          "buildVersion": "712",
+          "date": "2026-12-06T16:30:38Z",
+          "localizedDescription": "Source separation: this tree names Hermey only, and a guard keeps it that way. The shared card theme is neutral. No behaviour change.",
+          "downloadURL": "https://github.com/macblizzard/hermey/releases/download/v0.1.712/Hermey-0.1.712-b712.ipa",
+          "size": 6744911,
+          "minOSVersion": "17.0",
+          "sha256": "34c8d81e65ecc58f16f451a681c9c6eb915989f874e27cde9a6676e1ab5331cf"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Scan the pairing code shown by your Hermes host to connect this device.",
+          "NSLocalNetworkUsageDescription": "Hermes connects to your own Hermes host over your private network."
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "Hermes 0.1.712 (712)",
+      "identifier": "hermes-0.1.712-712",
+      "caption": "Source separation: this tree names Hermey only, and a guard keeps it that way. The shared card theme is neutral. No behaviour change.",
+      "date": "2026-12-06T16:30:38Z",
+      "tintColor": "#9A9AA0"
+    }
+  ],
+  "sourceURL": "https://github.com/macblizzard/hermey/releases/latest/download/altstore.json"
+}

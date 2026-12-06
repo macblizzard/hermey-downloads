@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Hermey</title>
+    <link>https://github.com/macblizzard/hermey/releases/tag/v0.1.712</link>
+    <description>Hermey for macOS</description>
+    <language>en</language>
+    <item>
+      <title>Hermey 0.1.712</title>
+      <pubDate>Sun, 06 Dec 2026 16:30:38 +0000</pubDate>
+      <sparkle:version>712</sparkle:version>
+      <sparkle:shortVersionString>0.1.712</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/macblizzard/hermey/releases/tag/v0.1.712</link>
+      <description>Source separation: this tree names Hermey only, and a guard keeps it that way. The shared card theme is neutral. No behaviour change.</description>
+      <enclosure url="https://macblizzard.github.io/hermey-downloads/Hermey-macOS-0.1.712.dmg" length="22282684" type="application/octet-stream"
+                 sparkle:edSignature="e6Tv7WnuX3F0cGNnUdCn893dvRuuFnsinNqIEWnaKJIXT3QTK+PgShhmFh/gSFdiR2K8XrrbnT21/TYyxlkADQ=="/>
+    </item>
+  </channel>
+</rss>

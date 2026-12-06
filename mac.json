@@ -1,0 +1,12 @@
+{
+  "app": "hermey",
+  "platform": "macos",
+  "version": "0.1.712",
+  "build": "712",
+  "size": 22282684,
+  "sha256": "9f25a9ffe445e4226163170f537cb1dd4c62547f46515cc9b6d9f696f2eaeb14",
+  "url": "https://macblizzard.github.io/hermey-downloads/Hermey-macOS-0.1.712.dmg",
+  "publishedAt": "2026-12-06T16:30:38Z",
+  "notes": "Source separation: this tree names Hermey only, and a guard keeps it that way. The shared card theme is neutral. No behaviour change.",
+  "minimumSystemVersion": "14.0"
+}
